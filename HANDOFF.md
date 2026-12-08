@@ -10,7 +10,7 @@
 
 | 站点 | 内核 | 鉴权 | 余额单位 |
 |---|---|---|---|
-| 88API（88api.ai） | new-api | 只读「访问令牌」 | `¥`（quota / 500000） |
+| 88API（88api.net） | new-api | 只读「访问令牌」 | `¥`（quota / 500000） |
 | APIMart（apimart.ai） | OpenAI 兼容网关 | `sk-` API Key | credits |
 
 - **没有 WebSocket / SSE**，所谓「实时」= 每 N 秒（默认 5–15s）轮询接口。

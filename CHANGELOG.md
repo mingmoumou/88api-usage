@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## v1.0.8 — 2026-12-08
+
+88API 域名从 `88api.ai` 迁移到 **`88api.net`**。
+
+### 修复
+
+- **旧域名已失效**：实测 `https://88api.ai/api/status` 返回 **HTTP 000**（连不上），所以所有版本不改都取不到数据。默认请求地址统一改为 `https://88api.net`。
+- 改动点：`sync.mjs` 的 `BASE` 默认值、挂件配置面板「获取 →」外链、README、HANDOFF。
+- 仍支持环境变量 `API88_BASE` 覆盖（自建或其他 new-api 中转站）。
+
+### 验证
+
+- `https://88api.net/api/status` → **HTTP 200**，`quota_per_unit=500000`、`symbol=¥`。
+- 用真实只读令牌实测：`/api/user/self` 正常返回余额；30 天窗口的 `/api/log/self` 拉到 200 条（2 页）。
+- `node rendercheck.mjs` 走新域名跑通：余额 6.18、更新时间正常、模型列表 3 行。
+
+### 兼容
+
+- **v1.0.7 及更早版本必须升级**，否则一直显示「同步失败」。
+- 回滚到上一版：`git checkout v1.0.7`（回滚后会连不上接口，仅用于对比代码）。
+
 ## v1.0.7 — 2026-11-20
 
 双击卡片标题栏直接收回灵动岛。

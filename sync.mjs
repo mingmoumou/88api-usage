@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const BASE = (process.env.API88_BASE || 'https://88api.ai').replace(/\/$/, '');
+export const BASE = (process.env.API88_BASE || 'https://88api.net').replace(/\/$/, '');
 const TOKEN_FILE = path.join(os.homedir(), '.88api', 'video-studio.json');
 const LOCAL_AUTH = path.join(path.dirname(fileURLToPath(import.meta.url)), 'auth.json');
 

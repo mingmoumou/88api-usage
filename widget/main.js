@@ -644,7 +644,7 @@ ipcMain.on('action', (_e, name, arg) => {
     dragging = false;
   }
   else if (name === 'set-config') setConfig(arg);
-  else if (name === 'open-88api') shell.openExternal('https://88api.ai');
+  else if (name === 'open-88api') shell.openExternal('https://88api.net');
   else if (name === 'open-apimart') shell.openExternal('https://apimart.ai/keys');
   else if (name === 'switch-site') {
     const i = Number(arg);
